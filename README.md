@@ -1,3 +1,5 @@
 # rose_for_mary
 
-A new Flutter project.
+A flutter app built to help christians pray the rosary.
+
+Hail Mary :)
